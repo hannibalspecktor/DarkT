@@ -29,7 +29,7 @@
   "platforms": [
     "Firefox Desktop"
   ],
-  "minimumFirefoxVersion": "140.0",
+  "minimumFirefoxVersion": "142.0",
   "license": "GPL-3.0-only",
   "permissions": {
     "theme": {
