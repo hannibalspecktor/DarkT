@@ -12,7 +12,7 @@ Materials in this folder are preparation only; no AMO submission has been made.
       DarkT is a WebExtension that uses Firefox's Theme API, not a static theme.
 - [ ] Upload `dist/darkt-1.6.xpi` for signing.
 - [ ] Attach the matching `dist/darkt-1.6-source.zip` to this version's source-code field for review.
-- [ ] Publish `dist/darkt-1.6-source.zip` at a public URL alongside the XPI and link it from the add-on/project page; the AMO reviewer source upload is not a public source download.
+- [ ] Use GitHub's automatically generated source-code archive for the public source download; do not attach the separate source ZIP to the GitHub release.
 - [ ] Select GNU General Public License v3 only (`GPL-3.0-only`).
 - [ ] Set English as the default listing language and add the German localization.
 - [ ] Paste summaries and descriptions from `description.en.md` and `description.de.md`.
