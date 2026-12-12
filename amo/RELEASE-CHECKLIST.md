@@ -6,13 +6,13 @@ Materials in this folder are preparation only; no AMO submission has been made.
 
 - [ ] Confirm the add-on name and `darkt` AMO slug are available.
 - [ ] Use the public developer account and complete its profile.
-- [ ] Use only the current version 1.5 package and the new add-on ID from
+- [ ] Use only the current version 1.6 package and the new add-on ID from
       `manifest.json`; do not reuse the deleted submission's files or ID.
 - [ ] Use **Upload a New Add-on** and submit it as an extension, not a theme.
       DarkT is a WebExtension that uses Firefox's Theme API, not a static theme.
-- [ ] Upload `dist/darkt-1.5.xpi` for signing.
-- [ ] Attach the matching `dist/darkt-1.5-source.zip` to this version's source-code field for review.
-- [ ] Publish `dist/darkt-1.5-source.zip` at a public URL alongside the XPI and link it from the add-on/project page; the AMO reviewer source upload is not a public source download.
+- [ ] Upload `dist/darkt-1.6.xpi` for signing.
+- [ ] Attach the matching `dist/darkt-1.6-source.zip` to this version's source-code field for review.
+- [ ] Publish `dist/darkt-1.6-source.zip` at a public URL alongside the XPI and link it from the add-on/project page; the AMO reviewer source upload is not a public source download.
 - [ ] Select GNU General Public License v3 only (`GPL-3.0-only`).
 - [ ] Set English as the default listing language and add the German localization.
 - [ ] Paste summaries and descriptions from `description.en.md` and `description.de.md`.
@@ -27,8 +27,8 @@ Materials in this folder are preparation only; no AMO submission has been made.
 
 ## Artifacts
 
-- Installable add-on: `dist/darkt-1.5.xpi`
-- Matching source/build archive: `dist/darkt-1.5-source.zip`
+- Installable add-on: `dist/darkt-1.6.xpi`
+- Matching source/build archive: `dist/darkt-1.6-source.zip`
 - Localized listing copy: `description.en.md`, `description.de.md`
 - Privacy text: `privacy.en.md`, `privacy.de.md`
 - Listing fields and screenshot captions: `metadata.json`

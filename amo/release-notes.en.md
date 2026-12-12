@@ -1,5 +1,6 @@
-# DarkT 1.5
+# DarkT 1.6
 
+- Copyright and author attribution standardized to Hannibal Specktor.
 - Dark Firefox theme with four text colors: white (default), yellow, light
   green, and cyan.
 - The selected color is stored locally and restored after Firefox restarts.

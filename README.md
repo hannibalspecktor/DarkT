@@ -2,7 +2,7 @@
 
 [Deutsch](README.md) | [English](README.en.md)
 
-**Version:** `1.5` (maßgeblich ist `manifest.json`)
+**Version:** `1.6` (maßgeblich ist `manifest.json`)
 
 Firefox-Erweiterung mit dunklem Anthrazit, blauem aktivem Tab und wählbarer
 Schriftfarbe: standardmäßig Weiß, außerdem Hellgelb, Hellgrün oder Cyan. Die
@@ -50,8 +50,8 @@ py -3 build.py
 
 Das Skript erstellt in `dist/`:
 
-- `darkt-1.5.xpi` — das installierbare Firefox-Add-on
-- `darkt-1.5-source.zip` — vollständiges Quelltext- und Buildpaket für AMO
+- `darkt-1.6.xpi` — das installierbare Firefox-Add-on
+- `darkt-1.6-source.zip` — vollständiges Quelltext- und Buildpaket für AMO
 
 `build.py` läuft nicht automatisch im Hintergrund. Nach Änderungen startest du
 den Build manuell mit `python3 build.py` (unter Windows mit `py -3 build.py`).
