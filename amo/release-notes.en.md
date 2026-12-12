@@ -1,6 +1,6 @@
-# DarkT 1.6
+# DarkT 1.7
 
-- Copyright and author attribution standardized to Hannibal Specktor.
+- Raised the minimum Firefox version to 142.
 - Dark Firefox theme with four text colors: white (default), yellow, light
   green, and cyan.
 - The selected color is stored locally and restored after Firefox restarts.

@@ -6,19 +6,19 @@ Materials in this folder are preparation only; no AMO submission has been made.
 
 - [ ] Confirm the add-on name and `darkt` AMO slug are available.
 - [ ] Use the public developer account and complete its profile.
-- [ ] Use only the current version 1.6 package and the new add-on ID from
+- [ ] Use only the current version 1.7 package and the new add-on ID from
       `manifest.json`; do not reuse the deleted submission's files or ID.
 - [ ] Use **Upload a New Add-on** and submit it as an extension, not a theme.
       DarkT is a WebExtension that uses Firefox's Theme API, not a static theme.
-- [ ] Upload `dist/darkt-1.6.xpi` for signing.
-- [ ] Attach the matching `dist/darkt-1.6-source.zip` to this version's source-code field for review.
+- [ ] Upload `dist/darkt-1.7.xpi` for signing.
+- [ ] Attach the matching `dist/darkt-1.7-source.zip` to this version's source-code field for review.
 - [ ] Use GitHub's automatically generated source-code archive for the public source download; do not attach the separate source ZIP to the GitHub release.
 - [ ] Select GNU General Public License v3 only (`GPL-3.0-only`).
 - [ ] Set English as the default listing language and add the German localization.
 - [ ] Paste summaries and descriptions from `description.en.md` and `description.de.md`.
 - [ ] Add release notes from `release-notes.en.md` and `release-notes.de.md`.
 - [ ] Select the Appearance category and review the prepared tags in `metadata.json`.
-- [ ] Select Firefox Desktop only; minimum version 140 is declared in the manifest.
+- [ ] Select Firefox Desktop only; minimum version 142 is declared in the manifest.
 - [ ] Declare no data collection. The manifest already uses `required: ["none"]`.
 - [ ] Upload the four 1280 × 800 preview screenshots and add their localized captions.
 - [ ] Add a support email or support URL in the AMO listing; none is invented in this package.
@@ -27,8 +27,8 @@ Materials in this folder are preparation only; no AMO submission has been made.
 
 ## Artifacts
 
-- Installable add-on: `dist/darkt-1.6.xpi`
-- Matching source/build archive: `dist/darkt-1.6-source.zip`
+- Installable add-on: `dist/darkt-1.7.xpi`
+- Matching source/build archive: `dist/darkt-1.7-source.zip`
 - Localized listing copy: `description.en.md`, `description.de.md`
 - Privacy text: `privacy.en.md`, `privacy.de.md`
 - Listing fields and screenshot captions: `metadata.json`

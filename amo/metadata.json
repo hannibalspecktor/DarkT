@@ -42,7 +42,7 @@
     }
   },
   "dataCollection": "none",
-  "sourceArchive": "dist/darkt-1.6-source.zip",
+  "sourceArchive": "dist/darkt-1.7-source.zip",
   "screenshots": [
     {
       "file": "amo/screenshots/darkt-white.png",

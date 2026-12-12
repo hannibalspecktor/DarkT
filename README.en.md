@@ -2,7 +2,7 @@
 
 [Deutsch](README.md) | [English](README.en.md)
 
-**Version:** `1.6` (canonical value: `manifest.json`)
+**Version:** `1.7` (canonical value: `manifest.json`)
 
 Firefox extension with a dark anthracite interface, a blue active tab, and
 selectable text colors: white by default, plus yellow, light green, or cyan.
@@ -50,8 +50,8 @@ py -3 build.py
 
 The script creates these files in `dist/`:
 
-- `darkt-1.6.xpi` — the installable Firefox add-on
-- `darkt-1.6-source.zip` — the complete source and build package for AMO
+- `darkt-1.7.xpi` — the installable Firefox add-on
+- `darkt-1.7-source.zip` — the complete source and build package for AMO
 
 The build does not run automatically in the background. After making changes,
 start it manually with `python3 build.py` (on Windows, `py -3 build.py`). It

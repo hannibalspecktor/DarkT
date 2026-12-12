@@ -1,6 +1,6 @@
-# DarkT 1.6
+# DarkT 1.7
 
-- Urheber- und Autorenangaben auf Hannibal Specktor vereinheitlicht.
+- Mindestversion für Firefox auf 142 angehoben.
 - Dunkles Firefox-Theme mit vier Schriftfarben: Weiß (Standard), Hellgelb,
   Hellgrün und Cyan.
 - Die Farbauswahl wird lokal gespeichert und nach einem Firefox-Neustart
