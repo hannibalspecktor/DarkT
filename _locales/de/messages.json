@@ -1,0 +1,41 @@
+{
+  "extensionName": {
+    "message": "DarkT"
+  },
+  "extensionDescription": {
+    "message": "Dunkles Firefox-Theme mit Toolbar-Auswahl für hellgelbe, hellgrüne, cyanfarbene oder weiße Schrift."
+  },
+  "toolbarTitle": {
+    "message": "DarkT-Schriftfarbe auswählen"
+  },
+  "popupTitle": {
+    "message": "Schriftfarbe"
+  },
+  "popupHint": {
+    "message": "Die Änderung gilt sofort und wird gespeichert."
+  },
+  "versionLabel": {
+    "message": "Version"
+  },
+  "choosePalette": {
+    "message": "Schriftfarbe auswählen"
+  },
+  "paletteYellow": {
+    "message": "Hellgelb"
+  },
+  "paletteGreen": {
+    "message": "Hellgrün"
+  },
+  "paletteCyan": {
+    "message": "Cyan"
+  },
+  "paletteWhite": {
+    "message": "Weiß"
+  },
+  "loadError": {
+    "message": "Gespeicherte Auswahl konnte nicht geladen werden."
+  },
+  "applyError": {
+    "message": "Farbe konnte nicht angewendet werden."
+  }
+}

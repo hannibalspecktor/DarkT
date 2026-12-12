@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<!-- Copyright (C) 2026 DarkT contributors. SPDX-License-Identifier: GPL-3.0-only -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DarkT</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main>
+    <h1 data-i18n="popupTitle">Text color</h1>
+    <p class="hint" data-i18n="popupHint">Takes effect immediately and is saved.</p>
+    <div class="options" role="group" aria-label="Choose a text color" data-i18n-aria="choosePalette">
+      <button class="option" type="button" data-palette="yellow" aria-pressed="false">
+        <span class="swatch yellow" aria-hidden="true"></span>
+        <span class="label" data-i18n="paletteYellow">Yellow</span>
+        <span class="check" aria-hidden="true">✓</span>
+      </button>
+      <button class="option" type="button" data-palette="green" aria-pressed="false">
+        <span class="swatch green" aria-hidden="true"></span>
+        <span class="label" data-i18n="paletteGreen">Light green</span>
+        <span class="check" aria-hidden="true">✓</span>
+      </button>
+      <button class="option" type="button" data-palette="cyan" aria-pressed="false">
+        <span class="swatch cyan" aria-hidden="true"></span>
+        <span class="label" data-i18n="paletteCyan">Cyan</span>
+        <span class="check" aria-hidden="true">✓</span>
+      </button>
+      <button class="option" type="button" data-palette="white" aria-pressed="false">
+        <span class="swatch white" aria-hidden="true"></span>
+        <span class="label" data-i18n="paletteWhite">White</span>
+        <span class="check" aria-hidden="true">✓</span>
+      </button>
+    </div>
+    <p id="status" role="status" aria-live="polite"></p>
+    <p id="version" class="version"></p>
+  </main>
+  <script src="../theme-data.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

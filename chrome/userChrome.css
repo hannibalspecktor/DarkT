@@ -1,0 +1,169 @@
+/*
+ * DarkT — optional userChrome.css
+ * ---------------------------------------------------------------
+ * Anthracite surfaces and a blue active tab. Text colours are
+ * intentionally left to the theme variant (yellow, green, cyan or white),
+ * so this file works with all four without changes.
+ * This file is optional: the WebExtension theme already colours
+ * the browser. These rules only add a few shapes and surfaces.
+ *
+ * How to enable:
+ *   1. about:config -> toolkit.legacyUserProfileCustomizations.stylesheets = true
+ *   2. Open your profile folder (about:support -> "Profile Folder")
+ *   3. Create a folder named "chrome" inside it
+ *   4. Copy this file into: <profile>/chrome/userChrome.css
+ *   5. Restart Firefox
+ *
+ * License: GPL-3.0-only (see LICENSE)
+ */
+
+:root {
+  --darkt-bg: #141619;
+  --darkt-frame: #1c1e22;
+  --darkt-toolbar: #23262b;
+  --darkt-surface: #23262b;
+  --darkt-raised: #2e3238;
+  --darkt-field: #141619;
+  --darkt-border: #3a3e45;
+  --darkt-accent: #60a5fa;
+  --darkt-active: #1d4ed8;
+  --darkt-radius: 10px;
+}
+
+/* ----------------------------------------------------------------
+ * Tabs: rounded tops and a blue active tab
+ * ---------------------------------------------------------------- */
+
+.tabbrowser-tab {
+  padding-inline: 2px !important;
+}
+
+.tabbrowser-tab .tab-background {
+  border-radius: 8px 8px 0 0 !important;
+  margin-block-start: 2px !important;
+  transition: background-color 120ms ease-out !important;
+}
+
+.tabbrowser-tab:hover .tab-background {
+  background-color: color-mix(in srgb, var(--darkt-raised) 65%, transparent) !important;
+}
+
+.tabbrowser-tab[selected] .tab-background {
+  background-color: var(--darkt-active) !important;
+  box-shadow: 0 -2px 0 0 #93c5fd inset !important;
+}
+
+.tabbrowser-tab .tab-close-button {
+  border-radius: 50% !important;
+}
+
+.tabbrowser-tab .tab-close-button:hover {
+  background-color: var(--darkt-raised) !important;
+}
+
+/* ----------------------------------------------------------------
+ * Address bar and search field
+ * ---------------------------------------------------------------- */
+
+#urlbar-background,
+#searchbar {
+  background-color: var(--darkt-field) !important;
+  border: 1px solid var(--darkt-border) !important;
+  border-radius: var(--darkt-radius) !important;
+  transition: border-color 120ms ease-out, box-shadow 120ms ease-out !important;
+}
+
+#urlbar[focused="true"] > #urlbar-background,
+#searchbar:focus-within {
+  border-color: var(--darkt-accent) !important;
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--darkt-accent) 55%, transparent),
+              0 10px 28px rgba(0, 0, 0, 0.35) !important;
+}
+
+#urlbar-results {
+  border-radius: var(--darkt-radius) !important;
+}
+
+.urlbarView-row {
+  border-radius: 8px !important;
+}
+
+.urlbarView-row[selected] {
+  background-color: var(--darkt-raised) !important;
+}
+
+/* ----------------------------------------------------------------
+ * Toolbar buttons, panels, menus
+ * ---------------------------------------------------------------- */
+
+toolbarbutton > .toolbarbutton-icon,
+toolbarbutton > .toolbarbutton-badge-stack,
+#PanelUI-menu-button > .toolbarbutton-badge-stack {
+  border-radius: 8px !important;
+}
+
+menupopup,
+panel {
+  --panel-background: var(--darkt-surface) !important;
+  --panel-color: var(--toolbar-color, #ffd75e) !important;
+  --panel-border-color: var(--darkt-border) !important;
+  --panel-separator-color: var(--darkt-border) !important;
+  --panel-item-hover-bgcolor: #2f5f9e !important;
+  --panel-item-active-bgcolor: var(--darkt-active) !important;
+  --panel-item-active-color: var(--toolbar-color, #ffd75e) !important;
+  background-color: var(--darkt-surface) !important;
+  color: var(--toolbar-color, #ffd75e) !important;
+}
+
+menupopup > menu,
+menupopup > menuitem,
+panel .subviewbutton {
+  color: var(--toolbar-color, #ffd75e) !important;
+}
+
+menupopup > menu[_moz-menuactive="true"],
+menupopup > menuitem[_moz-menuactive="true"] {
+  background-color: #2f5f9e !important;
+  color: var(--toolbar-color, #ffd75e) !important;
+}
+
+menupopup > menuitem[_moz-menuactive="true"],
+menupopup > menu[_moz-menuactive="true"] {
+  border-radius: 6px !important;
+}
+
+/* ----------------------------------------------------------------
+ * Sidebar and find bar
+ * ---------------------------------------------------------------- */
+
+#sidebar-box {
+  background-color: var(--darkt-frame) !important;
+}
+
+#sidebar-header {
+  border-bottom: 1px solid var(--darkt-border) !important;
+}
+
+findbar {
+  background-color: var(--darkt-surface) !important;
+  border-top: 1px solid var(--darkt-border) !important;
+}
+
+.findbar-textbox {
+  background-color: var(--darkt-field) !important;
+  border: 1px solid var(--darkt-border) !important;
+  border-radius: 8px !important;
+}
+
+.findbar-textbox:focus {
+  border-color: var(--darkt-accent) !important;
+}
+
+/* ----------------------------------------------------------------
+ * Scrollbars inside Firefox' own UI
+ * ---------------------------------------------------------------- */
+
+:root {
+  scrollbar-color: #4a4f58 var(--darkt-bg);
+  scrollbar-width: thin;
+}

@@ -1,0 +1,17 @@
+/*
+ * DarkT — optional userContent.css
+ * ---------------------------------------------------------------
+ * Applies the theme's scrollbar colours to web content.
+ * Websites are *not* recoloured; this only changes native
+ * scrollbars where a site does not style them itself.
+ *
+ * Copy next to userChrome.css: <profile>/chrome/userContent.css
+ * Requires toolkit.legacyUserProfileCustomizations.stylesheets = true.
+ *
+ * License: GPL-3.0-only (see LICENSE)
+ */
+
+:root {
+  scrollbar-color: #4a4f58 #141619;
+  scrollbar-width: thin;
+}

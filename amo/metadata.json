@@ -1,0 +1,76 @@
+{
+  "name": {
+    "en": "DarkT – Dark Theme Color Picker",
+    "de": "DarkT – Dunkles Theme mit Farbwahl"
+  },
+  "summary": {
+    "en": "A dark anthracite Firefox theme with a blue active tab. Choose white (default), yellow, light green, or cyan text from the toolbar button.",
+    "de": "Dunkles Firefox-Theme in Anthrazit mit blauem aktivem Tab. Wähle Weiß (Standard), Hellgelb, Hellgrün oder Cyan als Schriftfarbe über das Toolbar-Symbol."
+  },
+  "defaultLocale": "en",
+  "additionalLocales": [
+    "de"
+  ],
+  "categories": [
+    "Appearance"
+  ],
+  "tags": {
+    "en": [
+      "dark theme",
+      "appearance",
+      "customizable"
+    ],
+    "de": [
+      "dunkles Theme",
+      "Erscheinungsbild",
+      "anpassbar"
+    ]
+  },
+  "platforms": [
+    "Firefox Desktop"
+  ],
+  "minimumFirefoxVersion": "140.0",
+  "license": "GPL-3.0-only",
+  "permissions": {
+    "theme": {
+      "en": "Applies the selected palette to the Firefox interface.",
+      "de": "Wendet die ausgewählte Farbpalette auf die Firefox-Oberfläche an."
+    },
+    "storage": {
+      "en": "Stores the selected palette locally in Firefox.",
+      "de": "Speichert die gewählte Palette lokal in Firefox."
+    }
+  },
+  "dataCollection": "none",
+  "sourceArchive": "dist/darkt-1.5-source.zip",
+  "screenshots": [
+    {
+      "file": "amo/screenshots/darkt-white.png",
+      "caption": {
+        "en": "Design preview with white text (default)",
+        "de": "Design-Vorschau mit weißer Schrift (Standard)"
+      }
+    },
+    {
+      "file": "amo/screenshots/darkt-green.png",
+      "caption": {
+        "en": "Design preview with light green text",
+        "de": "Design-Vorschau mit hellgrüner Schrift"
+      }
+    },
+    {
+      "file": "amo/screenshots/darkt-cyan.png",
+      "caption": {
+        "en": "Design preview with cyan text",
+        "de": "Design-Vorschau mit cyanfarbener Schrift"
+      }
+    },
+    {
+      "file": "amo/screenshots/darkt-yellow.png",
+      "caption": {
+        "en": "Design preview with yellow text",
+        "de": "Design-Vorschau mit hellgelber Schrift"
+      }
+    }
+  ]
+}

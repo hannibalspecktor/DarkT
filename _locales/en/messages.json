@@ -1,0 +1,41 @@
+{
+  "extensionName": {
+    "message": "DarkT"
+  },
+  "extensionDescription": {
+    "message": "A dark Firefox theme with a toolbar selector for yellow, light green, cyan, or white text."
+  },
+  "toolbarTitle": {
+    "message": "Choose DarkT text color"
+  },
+  "popupTitle": {
+    "message": "Text color"
+  },
+  "popupHint": {
+    "message": "Changes apply immediately and are saved."
+  },
+  "versionLabel": {
+    "message": "Version"
+  },
+  "choosePalette": {
+    "message": "Choose a text color"
+  },
+  "paletteYellow": {
+    "message": "Yellow"
+  },
+  "paletteGreen": {
+    "message": "Light green"
+  },
+  "paletteCyan": {
+    "message": "Cyan"
+  },
+  "paletteWhite": {
+    "message": "White"
+  },
+  "loadError": {
+    "message": "Could not load the saved selection."
+  },
+  "applyError": {
+    "message": "Could not apply this color."
+  }
+}
