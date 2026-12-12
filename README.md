@@ -87,27 +87,3 @@ DarkT benötigt nur die Firefox-Berechtigungen `theme` und `storage`.
 DarkT liest keine Webseiteninhalte, überträgt keine Daten und fordert keine
 Host-Berechtigungen an. Das Manifest deklariert `none` für die Firefox-
 Datenerfassung.
-
-## Native Menü-Dropdowns
-
-Firefox unter Linux kann native Menü-Dropdowns mit Systemfarben darstellen.
-Für die Theme-Schriftfarbe in diesen Menüs ist `chrome/userChrome.css`
-erforderlich. Die Installation ist in der Datei beschrieben. In Firefox 157+
-können nicht ausgewählte Adressleisten-Vorschläge weiterhin Browser-
-Standardfarben verwenden.
-
-## Versionsschema
-
-DarkT verwendet ausschließlich `Hauptversion.Nebenversion`. Auf `1.9` folgt
-`2.0`. Die aktuelle Nummer steht in `manifest.json` und im Add-on-Popup.
-
-## AMO-Veröffentlichung
-
-Die deutschen und englischen Listingtexte stehen in
-`amo/description.de.md` und `amo/description.en.md`. Vor jeder Veröffentlichung
-die XPI und das dazugehörige Quelltextarchiv aus `dist/` verwenden und die
-Checkliste `amo/RELEASE-CHECKLIST.md` abarbeiten. Das Quelltextarchiv muss
-zusätzlich öffentlich neben der XPI bereitgestellt und verlinkt werden; der
-AMO-Reviewer-Upload allein ist kein öffentlicher Quelltext-Download. Die
-Listing-Vorschläge sind vorbereitet; AMO-Einreichung und Signierung erfolgen
-im Developer Hub.

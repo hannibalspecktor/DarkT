@@ -84,25 +84,3 @@ DarkT requests only Firefox's `theme` and `storage` permissions. `storage`
 keeps the selected palette locally in the browser. DarkT does not read website
 content, transmit data, or request host permissions. The manifest declares
 `none` for Firefox data collection.
-
-## Native menu dropdowns
-
-Firefox on Linux may render native menu dropdowns using system colors.
-`chrome/userChrome.css` is required for the selected theme text color in those
-menus; installation instructions are in that file. In Firefox 157 and later,
-unselected address-bar suggestions may continue to use browser-default colors.
-
-## Versioning
-
-DarkT uses only `major.minor` versions. After `1.9`, the next version is `2.0`.
-The current version is in `manifest.json` and the add-on popup.
-
-## AMO publication
-
-German and English listing copy is in `amo/description.de.md` and
-`amo/description.en.md`. Before each release, use the matching XPI and source
-archive from `dist/` and follow `amo/RELEASE-CHECKLIST.md`. The listing
-materials are prepared. Publish the source archive publicly alongside the XPI
-and link it from the add-on/project page; the AMO reviewer upload alone is not
-a public source download. Submission and signing are done in the AMO Developer
-Hub.
