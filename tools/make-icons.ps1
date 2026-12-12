@@ -1,6 +1,6 @@
 #requires -Version 5.1
 <#
-    Copyright (C) 2026 DarkT contributors
+    Copyright (C) 2026 Hannibal Specktor
     SPDX-License-Identifier: GPL-3.0-only
 
     Generates the DarkT icon set (PNG, transparent background).

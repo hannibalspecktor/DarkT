@@ -4,7 +4,7 @@
   "default_locale": "en",
   "name": "__MSG_extensionName__",
   "description": "__MSG_extensionDescription__",
-  "author": "DarkT contributors",
+  "author": "Hannibal Specktor",
   "browser_specific_settings": {
     "gecko": {
       "id": "{3a733cdd-3ebe-4016-aec9-34d6ac52dba0}",

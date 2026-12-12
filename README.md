@@ -21,7 +21,7 @@ die interaktive HTML-Vorschau ist [`preview/preview.html`](preview/preview.html)
 
 ## Lizenz
 
-Copyright (C) 2026 DarkT contributors.
+Copyright (C) 2026 Hannibal Specktor.
 
 DarkT steht unter der **GNU General Public License, Version 3, ausschließlich**
 (`GPL-3.0-only`). Der vollständige Lizenztext befindet sich in `LICENSE`.
